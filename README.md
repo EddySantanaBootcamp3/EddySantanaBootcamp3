@@ -54,7 +54,7 @@ Tecnologías de trabajo y aprendizaje, agrupadas por especialidad. El nivel de p
 
 Competencias en Excel, Power Query, Power BI y Looker; inteligencia de negocio, transformación de datos, indicadores y dashboards.
 
-<table><tr><td align="center" width="110"><img src="https://img.icons8.com/color/96/microsoft-excel-2019.png" alt="Excel" width="36" height="36"><br><sub>Excel</sub></td><td align="center" width="110"><img src="https://img.icons8.com/color/96/microsoft-excel-2019.png" alt="Power Query" width="36" height="36"><br><sub>Power Query</sub></td><td align="center" width="110"><img src="https://img.icons8.com/color/96/power-bi.png" alt="Power BI" width="36" height="36"><br><sub>Power BI</sub></td><td align="center" width="110"><img src="https://cdn.simpleicons.org/looker/4285F4" alt="Looker" width="36" height="36"><br><sub>Looker</sub></td></tr></table>
+<table><tr><td align="center" width="110"><img src="https://img.icons8.com/color/96/microsoft-excel-2019.png" alt="Excel" width="36" height="36"><br><sub>Excel</sub></td><td align="center" width="110"><img src="assets/power-query-symbol.svg" alt="" width="36" height="36"><br><sub>Power Query</sub></td><td align="center" width="110"><img src="https://img.icons8.com/color/96/power-bi.png" alt="Power BI" width="36" height="36"><br><sub>Power BI</sub></td><td align="center" width="110"><img src="https://cdn.simpleicons.org/looker/4285F4" alt="Looker" width="36" height="36"><br><sub>Looker</sub></td></tr></table>
 
 ## 04 — Analytical methodology
 
