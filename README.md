@@ -12,6 +12,7 @@ Málaga, España · [LinkedIn](https://www.linkedin.com/in/eddy-santana-5419a442
 | --- | --- |
 | **¿Cómo ha cambiado el alquiler en Málaga?** | **SPAIN 2035** analiza 436 secciones censales. La mejor regresión de la comparación histórica obtuvo un error medio de **27,12 €/mes** en 2023–2024. Los escenarios a 2035 no son predicciones validadas. [Código y metodología](https://github.com/EddySantanaBootcamp3/SPAIN-2035-Malaga) · [Dashboard](https://spain-2035-malaga.streamlit.app/) |
 | **¿Qué factores se asocian con el bienestar entre países?** | **World Happiness Analytics** analiza 147 países en el corte 2023–2025. El apoyo social presentó la mayor correlación observada con la puntuación (**r = 0,812**, 145 países con datos completos). Es un resultado exploratorio, no causal. [Análisis reproducible](https://github.com/EddySantanaBootcamp3/eda-felicidad-mundial) · [Informe ejecutivo](https://github.com/EddySantanaBootcamp3/eda-felicidad-mundial/blob/main/reports/informe_ejecutivo_felicidad.pdf) |
+| **¿Sirve un extracto de Kiva para estimar la tasa de financiación?** | La auditoría de **42.308 préstamos** encontró que todos aparecen financiados por completo. Sin ejemplos de contraste, el extracto no permite estimar la tasa de éxito. [Código, pruebas y resultados](https://github.com/EddySantanaBootcamp3/Proyecto2-kiva-data-cleaning-porEddy) |
 
 ## Cómo trabajo
 
