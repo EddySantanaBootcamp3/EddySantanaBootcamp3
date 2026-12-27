@@ -1,0 +1,16 @@
+name: Portfolio tests
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+      - fix/portfolio-evidence-20261222
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run standard-library tests
+        run: python3 -m unittest discover -s tests -v
